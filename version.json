@@ -1,13 +1,13 @@
 {
   "android": {
-    "versionCode": 16,
-    "versionName": "1.4.3",
-    "notes": "Only count applied jobs toward max applications limit (skipped jobs no longer consume quota).",
+    "versionCode": 17,
+    "versionName": "1.4.4",
+    "notes": "Fix duplicate Education entry creation, Dates attended From/To ordering & Month/Year dropdowns, school City resolution, and built-in browser Select compatibility.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-debug.apk"
   },
   "desktop": {
-    "version": "1.4.3",
-    "notes": "Clean aligned split UI, fixed hidden button bug, fixed job card titles, trusted mouse clicks, and stopped counting skipped jobs toward max applications limit.",
+    "version": "1.4.4",
+    "notes": "Fix ApplyFlow Browser dropdown/DOM attribute handling (get_dom_attribute), frozen EXE diagnostic fallback, duplicate Education entry prevention, From/To Dates attended ordering, and school City resolution.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-Windows.exe"
   }
 }
