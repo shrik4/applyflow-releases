@@ -1,13 +1,13 @@
 {
   "android": {
-    "versionCode": 13,
-    "versionName": "1.4.0",
-    "notes": "Version sync with Desktop v1.4.0 release.",
+    "versionCode": 14,
+    "versionName": "1.4.1",
+    "notes": "Version sync with Desktop v1.4.1 release.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-debug.apk"
   },
   "desktop": {
-    "version": "1.4.0",
-    "notes": "New Telegram-style collapsible left tabs, About & Updates tab, default built-in ApplyFlow Browser split side-by-side with automation controls, and fixed self-update DLL restart error.",
+    "version": "1.4.1",
+    "notes": "Fixed built-in ApplyFlow Browser CDP split startup, made ApplyFlow Browser the default desktop browser, and updated left sidebar with Antigravity-style toggle & bottom Settings.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-Windows.exe"
   }
 }
