@@ -1,0 +1,13 @@
+{
+  "android": {
+    "versionCode": 4,
+    "versionName": "1.3.1",
+    "notes": "Switched ApplyFlow updates to public releases feed (applyflow-releases) so main source code can stay Private.",
+    "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-debug.apk"
+  },
+  "desktop": {
+    "version": "1.3.1",
+    "notes": "Switched ApplyFlow updates to public releases feed (applyflow-releases) so main source code can stay Private.",
+    "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-Windows.exe"
+  }
+}
