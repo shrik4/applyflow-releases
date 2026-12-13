@@ -1,13 +1,13 @@
 {
   "android": {
-    "versionCode": 5,
-    "versionName": "1.3.2",
-    "notes": "ApplyFlow Desktop EXE now runs windowless (no black terminal) and auto-installs to Windows Start Menu & Desktop.",
+    "versionCode": 7,
+    "versionName": "1.3.4",
+    "notes": "Consistent APK signing key (smooth future updates), verified APK downloads with live progress, and instant update checks.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-debug.apk"
   },
   "desktop": {
-    "version": "1.3.2",
-    "notes": "No black terminal window! Opens like a native Windows app and adds Start Menu & Desktop shortcuts automatically.",
+    "version": "1.3.4",
+    "notes": "Instant update check, fixed Check Updates hover contrast, and direct in-app self-update download + restart.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-Windows.exe"
   }
 }
