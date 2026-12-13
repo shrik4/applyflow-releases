@@ -1,13 +1,13 @@
 {
   "android": {
-    "versionCode": 11,
-    "versionName": "1.3.8",
-    "notes": "Live horizontal progress bar + percentage (%) during in-app APK updates and clean release notes in About & update dialogs.",
+    "versionCode": 12,
+    "versionName": "1.3.9",
+    "notes": "Upgraded in-app APK updater to 6x parallel HTTP Range streams for much faster downloads.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-debug.apk"
   },
   "desktop": {
-    "version": "1.3.8",
-    "notes": "Live download progress bar + percentage (%) and MB counter during Windows in-app updates, plus clean release notes.",
+    "version": "1.3.9",
+    "notes": "Upgraded Windows EXE in-app updater to 6x parallel HTTP Range streams for much faster downloads.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-Windows.exe"
   }
 }
