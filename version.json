@@ -1,13 +1,13 @@
 {
   "android": {
-    "versionCode": 7,
-    "versionName": "1.3.4",
-    "notes": "Consistent APK signing key (smooth future updates), verified APK downloads with live progress, and instant update checks.",
+    "versionCode": 8,
+    "versionName": "1.3.5",
+    "notes": "Instant (<1s) Android update check, auto-resume after install permission, and live MB + % in-app download progress.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-debug.apk"
   },
   "desktop": {
-    "version": "1.3.4",
-    "notes": "Instant update check, fixed Check Updates hover contrast, and direct in-app self-update download + restart.",
+    "version": "1.3.5",
+    "notes": "Version sync with fast in-app updates for both Android and Windows.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-Windows.exe"
   }
 }
