@@ -1,13 +1,13 @@
 {
   "android": {
-    "versionCode": 15,
-    "versionName": "1.4.2",
-    "notes": "Updated LinkedIn auto-login selectors to support LinkedIn's new React login page (dynamic IDs + visible field detection).",
+    "versionCode": 16,
+    "versionName": "1.4.3",
+    "notes": "Only count applied jobs toward max applications limit (skipped jobs no longer consume quota).",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-debug.apk"
   },
   "desktop": {
-    "version": "1.4.2",
-    "notes": "Fixed LinkedIn auto-login on LinkedIn's redesigned React login page (visible autocomplete inputs + Sign in button detection) and guest search redirect handling.",
+    "version": "1.4.3",
+    "notes": "Clean aligned split UI, fixed hidden button bug, fixed job card titles, trusted mouse clicks, and stopped counting skipped jobs toward max applications limit.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-Windows.exe"
   }
 }
