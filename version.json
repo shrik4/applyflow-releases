@@ -1,13 +1,14 @@
 {
+  "feedbackUrl": "",
   "android": {
-    "versionCode": 17,
-    "versionName": "1.4.4",
-    "notes": "Fix duplicate Education entry creation, Dates attended From/To ordering & Month/Year dropdowns, school City resolution, and built-in browser Select compatibility.",
+    "versionCode": 18,
+    "versionName": "1.4.5",
+    "notes": "Added Notification Bell with development notice & user feedback comments, smarter PDF reading fallback, live AI model auto-switching, and Excel (.xlsx) history export.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-debug.apk"
   },
   "desktop": {
-    "version": "1.4.4",
-    "notes": "Fix ApplyFlow Browser dropdown/DOM attribute handling (get_dom_attribute), frozen EXE diagnostic fallback, duplicate Education entry prevention, From/To Dates attended ordering, and school City resolution.",
+    "version": "1.4.5",
+    "notes": "Added Notification Bell with development notice & user feedback comments, bundled all browser drivers (Chrome/Edge/Firefox) + selenium-manager with zero Python/Node prerequisites, flush split-browser header alignment, PDF fallback, live AI model auto-switch, and Excel (.xlsx) history export.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-Windows.exe"
   }
 }
