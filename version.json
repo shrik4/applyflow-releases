@@ -1,13 +1,13 @@
 {
   "android": {
-    "versionCode": 14,
-    "versionName": "1.4.1",
-    "notes": "Version sync with Desktop v1.4.1 release.",
+    "versionCode": 15,
+    "versionName": "1.4.2",
+    "notes": "Updated LinkedIn auto-login selectors to support LinkedIn's new React login page (dynamic IDs + visible field detection).",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-debug.apk"
   },
   "desktop": {
-    "version": "1.4.1",
-    "notes": "Fixed built-in ApplyFlow Browser CDP split startup, made ApplyFlow Browser the default desktop browser, and updated left sidebar with Antigravity-style toggle & bottom Settings.",
+    "version": "1.4.2",
+    "notes": "Fixed LinkedIn auto-login on LinkedIn's redesigned React login page (visible autocomplete inputs + Sign in button detection) and guest search redirect handling.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-Windows.exe"
   }
 }
