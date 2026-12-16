@@ -1,14 +1,14 @@
 {
   "feedbackUrl": "",
   "android": {
-    "versionCode": 20,
-    "versionName": "1.5.1",
-    "notes": "Added visible animated AI arrow cursor + status badge inside the built-in browser, adjustable 3-4s human fill delay, resume-grounded Current & Expected CTC editable boxes, character-limit & (In days) validation fixes, and clean 3-tab Setup navigation (Run & Jobs / AI & Pacing / Profile).",
+    "versionCode": 21,
+    "versionName": "1.6.0",
+    "notes": "Full Desktop parity on Android: Added on-device Offline Local AI (llama.cpp JNI with Qwen2.5 0.5B & Llama 3.2 1B GGUF download, RAM detection, Load/Unload/Test, and zero API key needed), plus Desktop-style 5-tab Workspace / Browser / History / Settings (3 sub-tabs) / About layout, animated AI arrow cursor, 3-4s pacing, and resume CTC sync.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-debug.apk"
   },
   "desktop": {
-    "version": "1.5.1",
-    "notes": "Aligned with Mobile v1.5.1 release: includes Offline Local AI (llama.cpp GGUF), visible animated AI arrow cursor, adjustable 3-4s human fill delay, resume-grounded CTC boxes, character-limit fixes, and 3-tab Settings UI.",
+    "version": "1.6.0",
+    "notes": "Synced v1.6.0 release alongside full Offline Local AI & Desktop-style UI launch for Android.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-Windows.exe"
   }
 }
