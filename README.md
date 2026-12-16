@@ -7,7 +7,7 @@
 **Upload your resume once. Auto-apply across LinkedIn on Windows Desktop and Android Mobile.**
 <sub>Made by Shrikar</sub>
 
-Bring your own **Google Gemini**, **OpenAI (ChatGPT)**, or **Groq** API key. ApplyFlow reads your resume, auto-fills search keywords & applicant details, drives a real browser (Chrome/Edge/Brave/Firefox on Windows or Built-in WebView on Android), attaches your resume, answers screening questions & dropdowns, catches validation errors live with AI, and notifies you automatically when new updates drop.
+Bring your own **Google Gemini**, **OpenAI (ChatGPT)**, or **Groq** API key — or run completely offline with built-in **Local AI (llama.cpp + GGUF)**. ApplyFlow reads your resume, auto-fills search keywords & applicant details, drives a real browser (ApplyFlow Split Browser, Chrome, Edge, Brave, or Firefox on Windows or Built-in WebView on Android), attaches your resume, animates an AI cursor across screening questions & dropdowns, catches validation errors live with AI, and notifies you automatically when new updates drop.
 
 [![Build & Release](https://img.shields.io/github/actions/workflow/status/shrik4/job-workspace-by-shrikar/build-apk.yml?branch=main&label=CI%20Build&style=flat-square&logo=github)](https://github.com/shrik4/job-workspace-by-shrikar/actions)
 [![Latest Release](https://img.shields.io/github/v/release/shrik4/applyflow-releases?label=Release&style=flat-square&color=10b981)](https://github.com/shrik4/applyflow-releases/releases)
@@ -47,10 +47,12 @@ Bring your own **Google Gemini**, **OpenAI (ChatGPT)**, or **Groq** API key. App
 </div>
 
 ### Desktop Features
-- **One-Click Windows `.exe`:** Zero Python setup — stores resumes, settings, and Chrome profiles safely in `%LOCALAPPDATA%\ShrikarAutoApplier`.
-- **Multi-Browser Choice:** Run automation in Google Chrome, Microsoft Edge, Brave, or Firefox.
-- **On-Demand Playwright CDP Error Inspector:** Automatically attaches over CDP only when LinkedIn throws an inline validation error (`Invalid input`, missed privacy consent checkbox, radio/dropdown error), extracts exact field prompts, gets AI fixes, and applies them immediately.
-- **In-App Update Alerts:** Checks for newer releases on startup and displays a one-click **Download Update** banner in the dashboard.
+- **One-Click Windows `.exe`:** Zero Python/Node setup — bundles browser drivers cleanly and stores resumes, settings, and Chrome profiles safely in `%LOCALAPPDATA%\ShrikarAutoApplier`.
+- **Offline Local AI (llama.cpp):** Download `Qwen2.5 0.5B` or `Llama 3.2 1B` quantized GGUF models on demand with automatic RAM tier detection, `mmap`, Vulkan GPU/CPU selection, and zero external API keys.
+- **Built-in Split Browser & Multi-Browser Choice:** Run inside the native split **ApplyFlow Browser** by default or switch between Chrome, Edge, Brave, and Firefox.
+- **Visual AI Arrow Cursor & Human Pacing:** Smooth animated cursor + status badge (`Reading question`, `Entering answer`) with an adjustable per-field delay (`3s` default → ~3–4s randomized spacing).
+- **On-Demand Playwright CDP Error Inspector:** Automatically attaches over CDP when LinkedIn shows inline validation errors (`Invalid input`, `X/20` character counters, `(In days)` notice prompts, styled consent checkboxes), gets targeted AI fixes, and applies them automatically.
+- **In-App Update Alerts:** Checks for newer releases on startup and installs Windows updates directly inside the app.
 
 ---
 
@@ -79,9 +81,9 @@ Bring your own **Google Gemini**, **OpenAI (ChatGPT)**, or **Groq** API key. App
 | Capability | Details |
 | :--- | :--- |
 | **Resume Parser** | Extracts text & clickable hyperlinks (LinkedIn, GitHub, Portfolio) from **PDF**, **DOCX**, and **TXT** |
-| **Multi-AI Auto-Switch** | Supports **Google Gemini**, **OpenAI (ChatGPT)**, and **Groq** — discovers live models and switches automatically on rate limits/errors |
-| **Auto-Fill & Normalization** | Auto-fills job keywords & profile details, converts `4 LPA` → `400000` when INR is asked, picks nearest location suggestions, and never outputs `"Not specified"` |
-| **Review Mode & CSV History** | Pauses before final submit if enabled (and auto-advances to the next job once you click Submit), exporting full results to CSV |
+| **Multi-AI + Offline Local AI** | Supports **Local AI (Offline llama.cpp GGUF)**, **Google Gemini**, **OpenAI (ChatGPT)**, and **Groq** — discovers live models and switches automatically on rate limits/errors |
+| **Auto-Fill & Normalization** | Estimates Current/Expected CTC from your resume, respects field `maxlength` & `X/Y` counters, converts `4 LPA` → `400000`, picks nearest location suggestions, and never outputs `"Not specified"` |
+| **Review Mode & Excel History** | Pauses before final submit if enabled (and auto-advances to the next job once you click Submit), exporting full results to Excel (`.xlsx`) |
 
 ---
 

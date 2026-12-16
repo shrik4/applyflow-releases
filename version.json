@@ -1,14 +1,14 @@
 {
   "feedbackUrl": "",
   "android": {
-    "versionCode": 18,
-    "versionName": "1.4.5",
-    "notes": "Added Notification Bell with development notice & user feedback comments, smarter PDF reading fallback, live AI model auto-switching, and Excel (.xlsx) history export.",
+    "versionCode": 19,
+    "versionName": "1.5.0",
+    "notes": "Version bump aligned with Desktop v1.5.0 release (includes Notification Bell, PDF fallback, live AI fallback, and Excel export).",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-debug.apk"
   },
   "desktop": {
-    "version": "1.4.5",
-    "notes": "Added Notification Bell with development notice & user feedback comments, bundled all browser drivers (Chrome/Edge/Firefox) + selenium-manager with zero Python/Node prerequisites, flush split-browser header alignment, PDF fallback, live AI model auto-switch, and Excel (.xlsx) history export.",
+    "version": "1.5.0",
+    "notes": "Added Offline Local AI (llama.cpp with Qwen2.5 0.5B & Llama 3.2 1B GGUF + hardware RAM policy), visible animated AI arrow cursor, adjustable 3-4s human fill delay, resume-grounded CTC estimation, character-limit & (In days) validation fixes, and redesigned 3-tab Settings UI with crisp hover contrast.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-Windows.exe"
   }
 }
