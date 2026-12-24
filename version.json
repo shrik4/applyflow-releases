@@ -1,14 +1,14 @@
 {
   "feedbackUrl": "",
   "android": {
-    "versionCode": 23,
-    "versionName": "1.8.0",
-    "notes": "NEW ApplyFlow Agent on your phone: type or speak a task and it opens apps, taps, scrolls and types for you. A floating button lets you talk to it from any app. It asks before it sends, buys, applies, deletes or calls, never reads banking or password apps, and has a Stop button. Opening apps and searching need no AI key; longer tasks use your Gemini, OpenAI or Groq key. It is off until you switch it on in the new Agent tab, and needs Android 11 or newer for the Enter key. About & updates is now inside Settings. This is the first version of the phone agent, so please report anything that goes wrong.",
+    "versionCode": 24,
+    "versionName": "1.8.1",
+    "notes": "Your own listening screen instead of Google's window: tap the button, speak, and see your words live (your phone's speech service still turns sound into text, and Android asks for the microphone once). A ring now shows where ApplyFlow Agent goes and taps. It asks before it deletes, discards or replaces anything. The Agent tab keeps a history of every task with its steps. Account & Pacing is gone from Settings: those options are now in Workspace.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-debug.apk"
   },
   "desktop": {
-    "version": "1.8.0",
-    "notes": "NEW hands-free ApplyFlow Agent: switch on Hands-free, call it by name and say the task. It tells you what it is doing, and you can answer 'yes, do it', 'no' or 'stop' by voice (English). It finds buttons and boxes by their names, so clicks are more accurate. Everyday requests such as opening apps and sites, searching, volume and media keys need no AI; longer tasks use your NVIDIA, Gemini, OpenAI or Groq key. SIMPLER ApplyFlow Agent page: one task box, approvals, recent activity and all voice settings in one place. The panda's Voice button now ignores speech that is not a task. SAFER: it refuses password boxes and checks risky buttons on apps and web pages before pressing them.",
+    "version": "1.8.1",
+    "notes": "Apply on MORE JOB SITES: company websites, Naukri, Indeed, Foundit, Internshala, Shine and any careers page you add, not only LinkedIn Easy Apply. The new sites are a first version, so keep 'Let me check each application before it is sent' on at first. It answers from your resume and profile, asks you once when it does not know, and remembers. It waits for you at sign-in, OTP and security checks. A ring shows where ApplyFlow Agent moves and clicks, and it asks before anything is deleted or overwritten. History keeps every job with its answers and every agent task with its steps. NEW human-like voice that works offline: ApplyFlow Agent page, Get the human voice (99 MB, once). The agent now does what you say instead of only answering, opens any installed app, and has a simpler page. Account & Automation is gone from Settings: each option is now where you use it.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-Windows.exe"
   }
 }

@@ -71,7 +71,7 @@ Bring your own **Google Gemini**, **OpenAI (ChatGPT)**, or **Groq** API key — 
 
 ### Mobile Features
 - **Offline Local AI (llama.cpp GGUF on Phone):** Download `Qwen2.5 0.5B` or `Llama 3.2 1B` quantized GGUF models directly onto your phone with RAM-tier safety checks, live progress, Load/Unload controls, and zero cloud API keys — or switch seamlessly to Gemini, ChatGPT, or Groq.
-- **Desktop-Style 5-Tab Layout & 3-Tab Settings:** Clean **Workspace**, **Browser**, **History**, **Settings** (**AI & Models** / **Account & Pacing** / **Profile**), and **About** navigation mirroring the desktop app.
+- **Desktop-Style 5-Tab Layout:** Clean **Workspace**, **Agent**, **Browser**, **History** and **Settings** (**AI & Models** / **Profile**, with About & updates inside).
 - **Built-In LinkedIn Browser + Animated AI Cursor:** Stays signed in across runs via `CookieManager`, supports Desktop Mode toggle, glides a visual SVG arrow cursor + status pill across fields, paces answers with an adjustable `3s` (~3–4s randomized) delay, and shows floating **Continue / Stop** controls right over LinkedIn.
 - **Smart Validation & Resume CTC:** Enforces `maxlength` / `X/Y` counters and `(In days)` notice rules cleanly, and estimates **Current & Expected CTC** from your resume with synced editable boxes.
 - **Zero-Tap Resume Attachment & In-App Updates:** Auto-supplies your PDF/DOCX/TXT resume via `WebChromeClient` and installs new APK releases right inside the app.
