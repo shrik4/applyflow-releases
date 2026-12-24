@@ -1,14 +1,14 @@
 {
   "feedbackUrl": "",
   "android": {
-    "versionCode": 25,
-    "versionName": "1.8.2",
-    "notes": "Same app as 1.8.1 with a new version number, so phone and PC stay together. This update is mainly for the Windows app: a working human-like voice, much better hearing, whole tasks without a key, and a livelier panda.",
+    "versionCode": 26,
+    "versionName": "1.8.3",
+    "notes": "Everyday helper: ask for the weather, news, time or battery, set timers, alarms and reminders, and say \"remember that...\". No AI key needed, on PC and phone. PC also: volume and brightness to a number, lock, read the screen or clipboard. Phone also: flashlight, music, calls and settings pages.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-debug.apk"
   },
   "desktop": {
-    "version": "1.8.2",
-    "notes": "FIXED: the human-like voice was silent. It now speaks; if you already downloaded it, there is nothing to download again. BETTER HEARING: ApplyFlow Agent page, Get better hearing (one download) - it understands your words and accent much better, offline. NO KEY NEEDED: with the offline model Qwen3.5 4B (2.6 GB, once, for PCs with 8 GB memory or more) ApplyFlow Agent can work through whole tasks. It is slower than a cloud AI and can still make mistakes, so it asks before it sends or deletes. Several simple requests in one sentence and sums work without any AI. The panda now breathes, blinks, hops, watches your mouse, falls asleep and celebrates.",
+    "version": "1.8.3",
+    "notes": "Everyday helper: ask for the weather, news, time or battery, set timers, alarms and reminders, and say \"remember that...\". No AI key needed, on PC and phone. PC also: volume and brightness to a number, lock, read the screen or clipboard. Phone also: flashlight, music, calls and settings pages.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-Windows.exe"
   }
 }
