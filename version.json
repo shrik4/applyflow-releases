@@ -1,14 +1,14 @@
 {
   "feedbackUrl": "",
   "android": {
-    "versionCode": 21,
-    "versionName": "1.6.0",
-    "notes": "Full Desktop parity on Android: Added on-device Offline Local AI (llama.cpp JNI with Qwen2.5 0.5B & Llama 3.2 1B GGUF download, RAM detection, Load/Unload/Test, and zero API key needed), plus Desktop-style 5-tab Workspace / Browser / History / Settings (3 sub-tabs) / About layout, animated AI arrow cursor, 3-4s pacing, and resume CTC sync.",
+    "versionCode": 22,
+    "versionName": "1.7.0",
+    "notes": "Version sync with the v1.7.0 Windows release. No functional changes on Android: LinkedIn automation and Offline Local AI work as in v1.6.0. ApplyFlow Agent, the floating panda, and AI Companion are Windows-only.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-debug.apk"
   },
   "desktop": {
-    "version": "1.6.0",
-    "notes": "Synced v1.6.0 release alongside full Offline Local AI & Desktop-style UI launch for Android.",
+    "version": "1.7.0",
+    "notes": "NEW ApplyFlow Agent: controls your whole laptop by typed or spoken command (e.g. 'open notepad and type ...'), with Drive, Window, Dry-Run and Guide modes, offline Windows speech recognition, a consent screen, an approval step for recognised submit/send/delete/pay actions, and instant stop when you move the mouse, press a key, or press Esc twice. NEW floating panda: an animated, transparent, always-on-top companion that stays when the main window is closed, with Run, Chat, Voice, Stop and Open controls; sharp on high-DPI and multi-monitor setups. NEW AI Companion (Settings > AI Companion): custom name and personality, offline wake word with in-app model download and progress, local Windows or Piper voices with preview, conversation memory, and automatic fallback between Local AI and your saved cloud providers. Chat never controls your computer. NEW NVIDIA NIM provider alongside Gemini, OpenAI, Groq and Local AI. SECURITY: desktop control is limited to this PC unless you set a dashboard PIN, and the agent cannot open or type into command shells.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-Windows.exe"
   }
 }
