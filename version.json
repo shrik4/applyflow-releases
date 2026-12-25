@@ -1,14 +1,14 @@
 {
   "feedbackUrl": "",
   "android": {
-    "versionCode": 28,
-    "versionName": "1.8.5",
-    "notes": "NEW: hands-free. Switch it on in Agent, then say \"ApplyFlow Agent\" in any app and tell it the task; \"ApplyFlow Agent, stop\" stops it. NEW: the animated panda is on your phone. It is the floating button, listens when you speak, thinks while it works, hops when it needs your answer and celebrates when done. NEW: an ApplyFlow account. Make one or log in when the app opens; you can log out or delete it in Settings. Your resume, answers and AI keys stay on this phone.",
+    "versionCode": 29,
+    "versionName": "1.8.6",
+    "notes": "NEW: a better login page with the panda, \"Show password\" and \"Send a new code\". FIXED: when a login is needed, the app asks for it within a minute. NEW: hands-free. Switch it on in Agent, then say \"ApplyFlow Agent\" in any app and tell it the task; \"ApplyFlow Agent, stop\" stops it. NEW: the animated panda is on your phone. It is the floating button, listens when you speak, thinks while it works, hops when it needs your answer and celebrates when done. NEW: an ApplyFlow account. Make one or log in when the app opens; you can log out or delete it in Settings. Your resume, answers and AI keys stay on this phone.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-debug.apk"
   },
   "desktop": {
-    "version": "1.8.5",
-    "notes": "NEW: an ApplyFlow account. Make one or log in when the app opens; you can log out or delete it in Settings, Applicant Profile. Your resume, answers, passwords and AI keys stay on this PC. FIXED: after \"Update Now\" the old version could start again and offer the same update. If this update does that too, download it once from the releases page; later updates then work.",
+    "version": "1.8.6",
+    "notes": "NEW: a better login page with the panda, \"Show password\" and \"Send a new code\". FIXED: when a login is needed, the app asks for it within a minute. NEW: an ApplyFlow account. Make one or log in when the app opens; you can log out or delete it in Settings, Applicant Profile. Your resume, answers, passwords and AI keys stay on this PC. FIXED: after \"Update Now\" the old version could start again and offer the same update. If this update does that too, download it once from the releases page; later updates then work.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-Windows.exe"
   }
 }
