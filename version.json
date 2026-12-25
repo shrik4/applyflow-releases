@@ -1,14 +1,14 @@
 {
   "feedbackUrl": "",
   "android": {
-    "versionCode": 26,
-    "versionName": "1.8.3",
-    "notes": "Everyday helper: ask for the weather, news, time or battery, set timers, alarms and reminders, and say \"remember that...\". No AI key needed, on PC and phone. PC also: volume and brightness to a number, lock, read the screen or clipboard. Phone also: flashlight, music, calls and settings pages.",
+    "versionCode": 27,
+    "versionName": "1.8.4",
+    "notes": "Same app as 1.8.3 with a new version number, so phone and PC stay together. The new job portal login is in the Windows app.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-debug.apk"
   },
   "desktop": {
-    "version": "1.8.3",
-    "notes": "Everyday helper: ask for the weather, news, time or battery, set timers, alarms and reminders, and say \"remember that...\". No AI key needed, on PC and phone. PC also: volume and brightness to a number, lock, read the screen or clipboard. Phone also: flashlight, music, calls and settings pages.",
+    "version": "1.8.4",
+    "notes": "JOB PORTAL LOGIN: when a LinkedIn job opens a company portal that wants a login, ApplyFlow can now sign in or make the account for you. Fill it in once: Settings, Applicant Profile, Job portal login. Your name, phone and other details come from your profile. Verification codes and links are read from your email if you add an app password, or ApplyFlow asks you for the code. When it needs you, a sign-in window pops up, and it carries on by itself after you have signed in. Your password is locked with your Windows account and is never shown or logged. ALSO FIXED: \"open Chrome and open YouTube\" (or any other website) and calculating, for example \"calculate 25 times 4\", \"10 percent of 500\" or \"open calculator and add 5 and 6\".",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-Windows.exe"
   }
 }
