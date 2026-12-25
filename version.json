@@ -1,14 +1,14 @@
 {
   "feedbackUrl": "",
   "android": {
-    "versionCode": 32,
-    "versionName": "1.8.9",
-    "notes": "FIXED: \"Hey Alex\" (the name you choose) is heard now, also in rooms that are not quiet, and the Agent page shows whether it is listening. NEW: NVIDIA in Settings, AI. Paste your free key from build.nvidia.com; resume reading, job questions and the agent all use it. Each AI company now shows where to get its key.",
+    "versionCode": 33,
+    "versionName": "1.8.10",
+    "notes": "FIXED: on company websites like Apple's, \"Submit Resume\" only opens the application. ApplyFlow took it for the last button and went back to LinkedIn. Now it goes on: it waits while you sign in, fills in the form, and counts a job only when a real form was sent. FIXED: NVIDIA answers without long thinking, a busy model is replaced by a quicker one, and a key that NVIDIA refuses is reported when you save it.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-debug.apk"
   },
   "desktop": {
-    "version": "1.8.9",
-    "notes": "NVIDIA: the backup models are up to date again, and the list shows only models that can answer.",
+    "version": "1.8.10",
+    "notes": "FIXED: on company websites like Apple's, \"Submit Resume\" only opens the application. ApplyFlow took it for the last button and went back to LinkedIn. Now it goes on: it waits while you sign in, fills in the form, and counts a job only when a real form was sent. FIXED: NVIDIA answers without long thinking, a busy model is replaced by a quicker one, and a key that NVIDIA refuses is reported when you save it.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-Windows.exe"
   }
 }
