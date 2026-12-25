@@ -1,21 +1,59 @@
-MIT License
+ApplyFlow - Proprietary Licence
+Copyright (c) 2026 Shrikar Shettigar. All rights reserved.
 
-Copyright (c) 2026 Shrikar
+This licence covers ApplyFlow and ApplyFlow Agent: the source code, the
+Windows and Android apps, the design, pictures, animations, texts and
+documents in this repository and in the official releases (the "Software"),
+as published from 26 December 2026 (version 1.8.11) on.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+The Software is protected by copyright law and international treaties. It is
+not open source. You get no rights in it except those written here.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. WHAT YOU MAY DO
+   You may download the official ApplyFlow apps from
+   https://github.com/shrik4/applyflow-releases, install them on your own
+   devices and use them free of charge for your own job search and personal
+   tasks. This permission is personal, cannot be passed on, and can be ended.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+2. WHAT YOU MAY NOT DO
+   Without written permission from Shrikar Shettigar you may not:
+   a) copy, publish, upload, mirror, share or distribute the Software or any
+      part of it, changed or unchanged;
+   b) change it, translate it, or make other works based on it;
+   c) sell, rent, lend or license it, or offer it as a service;
+   d) use its source code, design, pictures or texts in another product;
+   e) release it under another name, or remove or change the name of the
+      author, this licence or any copyright notice;
+   f) decompile, disassemble or reverse engineer it, except where the law
+      allows this and does not let a licence forbid it;
+   g) use it to train, test or build an artificial intelligence model.
+   Being able to see the source code gives no permission to use it.
+
+3. GITHUB
+   While a repository is public, GitHub's Terms of Service let other GitHub
+   users view it and fork it on GitHub. This licence gives nothing beyond
+   that.
+
+4. PARTS MADE BY OTHERS
+   The Software contains parts made by other people. They are not claimed here
+   and stay under their own licences. Nothing in this licence limits the
+   rights those licences give you, and for those parts they come first.
+
+5. ENDING
+   If you break this licence, your permission ends at once. You must then stop
+   using the Software and delete every copy. The author may ask for removal
+   of copies, for an injunction and for damages.
+
+6. NO WARRANTY
+   The Software is provided "as is", without warranty of any kind. As far as
+   the law allows, the author is not liable for any damage from using it or
+   from not being able to use it. You are responsible for the applications you
+   send and for following the rules of the websites you use.
+
+7. LAW
+   This licence is governed by the laws of India. If one part of it is not
+   valid, the rest stays in force.
+
+8. PERMISSION
+   For anything not allowed above, ask first:
+   https://github.com/shrik4
