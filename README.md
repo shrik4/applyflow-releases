@@ -7,7 +7,7 @@
 **Upload your resume once. Auto-apply across LinkedIn on Windows Desktop and Android Mobile.**
 <sub>Made by Shrikar</sub>
 
-Bring your own **Google Gemini**, **OpenAI (ChatGPT)**, or **Groq** API key — or run completely offline with built-in **Local AI (llama.cpp + GGUF)**. ApplyFlow reads your resume, auto-fills search keywords & applicant details, drives a real browser (ApplyFlow Split Browser, Chrome, Edge, Brave, or Firefox on Windows or Built-in WebView on Android), attaches your resume, animates an AI cursor across screening questions & dropdowns, catches validation errors live with AI, and notifies you automatically when new updates drop.
+Bring your own **Google Gemini**, **OpenAI (ChatGPT)**, **Groq**, or **NVIDIA** API key — or run completely offline with built-in **Local AI (llama.cpp + GGUF)**. ApplyFlow reads your resume, auto-fills search keywords & applicant details, drives a real browser (ApplyFlow Split Browser, Chrome, Edge, Brave, or Firefox on Windows or Built-in WebView on Android), attaches your resume, animates an AI cursor across screening questions & dropdowns, catches validation errors live with AI, and notifies you automatically when new updates drop.
 
 [![Build & Release](https://img.shields.io/github/actions/workflow/status/shrik4/job-workspace-by-shrikar/build-apk.yml?branch=main&label=CI%20Build&style=flat-square&logo=github)](https://github.com/shrik4/job-workspace-by-shrikar/actions)
 [![Latest Release](https://img.shields.io/github/v/release/shrik4/applyflow-releases?label=Release&style=flat-square&color=10b981)](https://github.com/shrik4/applyflow-releases/releases)
@@ -83,7 +83,7 @@ Bring your own **Google Gemini**, **OpenAI (ChatGPT)**, or **Groq** API key — 
 | Capability | Details |
 | :--- | :--- |
 | **Resume Parser** | Extracts text & clickable hyperlinks (LinkedIn, GitHub, Portfolio) from **PDF**, **DOCX**, and **TXT** |
-| **Multi-AI + Offline Local AI** | Supports **Local AI (Offline llama.cpp GGUF)**, **Google Gemini**, **OpenAI (ChatGPT)**, and **Groq** — discovers live models and switches automatically on rate limits/errors |
+| **Multi-AI + Offline Local AI** | Supports **Local AI (Offline llama.cpp GGUF)**, **Google Gemini**, **OpenAI (ChatGPT)**, **Groq**, and **NVIDIA** — discovers live models and switches automatically on rate limits/errors |
 | **Auto-Fill & Normalization** | Estimates Current/Expected CTC from your resume, respects field `maxlength` & `X/Y` counters, converts `4 LPA` → `400000`, picks nearest location suggestions, and never outputs `"Not specified"` |
 | **Review Mode & Excel History** | Pauses before final submit if enabled (and auto-advances to the next job once you click Submit), exporting full results to Excel (`.xlsx`) |
 
