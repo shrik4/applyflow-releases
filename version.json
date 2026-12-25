@@ -1,14 +1,14 @@
 {
   "feedbackUrl": "",
   "android": {
-    "versionCode": 30,
-    "versionName": "1.8.7",
-    "notes": "NEW LOOK: every page of the app is new. Home takes you through three simple steps, shows how many jobs were applied and has one big Start button. The round button at the top right holds your account: log out, updates, feedback. History shows each job as a card you can tap to open it, with filters. Dark theme when your phone uses it. What you type on Home is kept. Clearing the history or deleting an AI model asks you first. BETTER: a clear message when the email with your code could not be sent.",
+    "versionCode": 31,
+    "versionName": "1.8.8",
+    "notes": "NEW: applies on Naukri, Indeed, Foundit, Internshala, Shine and company websites, not only Easy Apply. One email and password for every job website; it makes the account when needed. You see an arrow and a box around the field it is filling. It asks once what it does not know and remembers it. Resumes are read properly, also without AI. AGENT: give it your own name (\"Hey Alex\") and it answers with yours. It turns the flashlight off, writes in your notes, scrolls Instagram, puts a comment (asks before posting), remembers what you said last, and a new request always replaces a stuck one. A talking panda on the login page, and a better offline AI for phones with 8 GB memory.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-debug.apk"
   },
   "desktop": {
-    "version": "1.8.7",
-    "notes": "NEW: an Account button at the top right. Press it to log out, open your account settings, or log in. BETTER: a clear message when the email with your code could not be sent.",
+    "version": "1.8.8",
+    "notes": "NEW: one login for every job website on the Workspace page; ApplyFlow signs in or makes the account. The field being filled has a box around it, so you see where it is. Resumes are read properly, also without AI. AGENT: answers with your name, remembers what you said last (write, scroll, next, put a comment, do it again), and a new request replaces a stuck one. A talking panda on the login page, and a better offline AI (Qwen3.5 2B).",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-Windows.exe"
   }
 }
