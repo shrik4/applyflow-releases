@@ -42,10 +42,14 @@
 ## Applying for jobs
 
 - **Many job websites:** LinkedIn, Naukri, Indeed, Foundit, Internshala, Shine, and any careers page you add.
+- **Asks companies directly:** more than 80 companies, such as Okta, Stripe, Razorpay and InMobi, publish their open jobs. ApplyFlow reads those lists and opens the form itself. No login needed.
+- **New jobs every day:** a job you applied to or skipped is not opened again, and the newest LinkedIn jobs come first.
+- **Shows how well a job fits:** it compares the skills in the job with your resume, and can skip the ones that do not fit. This works without any AI.
 - **Company websites too:** not only Easy Apply. It goes through forms with several steps, on the company's own page.
 - **Honest answers:** when your resume does not say it, ApplyFlow asks you once and remembers your answer. It does not make things up.
 - **One login for job websites:** it can sign in or make the account for you. When a website needs you, for a security check or an Apple, Google or Microsoft account, it waits.
 - **You see where it is filling:** an arrow and a box stay on the field it is working on.
+- **Proof:** a picture of what the website said after sending, kept on your device.
 - **Full history:** every job with its result and the answers given, also as an Excel file.
 
 <div align="center">
@@ -94,6 +98,7 @@ When one model is busy, ApplyFlow tries the next one.
 | | Windows | Android |
 | :--- | :---: | :---: |
 | Apply on job websites and company websites | ✓ | ✓ |
+| Company job lists, match score and proof pictures | ✓ | ✓ |
 | Reads your resume, also without AI | ✓ | ✓ |
 | Offline AI | ✓ | ✓ |
 | ApplyFlow Agent with a name you choose | ✓ | ✓ |

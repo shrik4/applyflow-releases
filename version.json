@@ -1,14 +1,14 @@
 {
   "feedbackUrl": "",
   "android": {
-    "versionCode": 34,
-    "versionName": "1.8.11",
-    "notes": "NEW LICENCE: ApplyFlow stays free for your own use, but copying, changing, selling or sharing it is not allowed. FIXED: on company websites like Apple's, \"Submit Resume\" only opens the application. ApplyFlow took it for the last button and went back to LinkedIn. Now it goes on: it waits while you sign in, fills in the form, and counts a job only when a real form was sent. FIXED: NVIDIA answers without long thinking, a busy model is replaced by a quicker one, and a key that NVIDIA refuses is reported when you save it.",
+    "versionCode": 35,
+    "versionName": "1.8.12",
+    "notes": "NEW: company job lists. ApplyFlow asks more than 80 companies directly for open jobs and opens their application form, without LinkedIn. Tick it under Where should I look?. NEW every day: jobs you applied to or skipped are never opened again, and LinkedIn shows the newest jobs first. NEW: see how well each job fits your resume, and skip the ones that do not. NEW: a proof picture of what the website said after sending, in History. Closed jobs are skipped at once.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-debug.apk"
   },
   "desktop": {
-    "version": "1.8.11",
-    "notes": "NEW LICENCE: ApplyFlow stays free for your own use, but copying, changing, selling or sharing it is not allowed. FIXED: on company websites like Apple's, \"Submit Resume\" only opens the application. ApplyFlow took it for the last button and went back to LinkedIn. Now it goes on: it waits while you sign in, fills in the form, and counts a job only when a real form was sent. FIXED: NVIDIA answers without long thinking, a busy model is replaced by a quicker one, and a key that NVIDIA refuses is reported when you save it.",
+    "version": "1.8.12",
+    "notes": "NEW: company job lists. ApplyFlow asks more than 80 companies directly for open jobs and opens their application form, without LinkedIn. Tick it under Where to apply. NEW every day: jobs you applied to or skipped are never opened again, and LinkedIn shows the newest jobs first. NEW: see how well each job fits your resume, and skip the ones that do not. NEW: a proof picture of what the website said after sending, in History. Closed jobs are skipped at once. FIXED: on some simple forms, choosing a city could send the application before you checked it.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-Windows.exe"
   }
 }
