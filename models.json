@@ -29,8 +29,8 @@
     {
       "name": "NVIDIA",
       "models": [
-        "Nemotron 3 Ultra 550B",
         "Nemotron 3.5 Lightning 30B",
+        "Nemotron 3 Ultra 550B",
         "Nemotron 3.5 Super VL 120B",
         "Qwen4 35B",
         "GLM 5.3 Flash"

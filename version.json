@@ -1,14 +1,14 @@
 {
   "feedbackUrl": "",
   "android": {
-    "versionCode": 39,
-    "versionName": "1.8.16",
-    "notes": "FIXED: Company job lists find many more jobs. Names like GenAI Engineer or HR Executive, several cities, Work from home and spelling mistakes like Banglore now work, and when nothing is found it says the real reason. FIXED: ask \"what am I watching?\" and it looks at your screen. NEW: \"click the first one\" opens the first result.",
+    "versionCode": 40,
+    "versionName": "1.8.17",
+    "notes": "NVIDIA now starts with a faster model for new users. The big change in this version is a much smarter ApplyFlow Agent on Windows.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-debug.apk"
   },
   "desktop": {
-    "version": "1.8.16",
-    "notes": "FIXED: Company job lists find many more jobs. Names like GenAI Engineer or HR Executive, several cities, Work from home and spelling mistakes like Banglore now work, and when nothing is found it says the real reason. FIXED: ask \"what am I watching?\" and it looks at your screen. NEW: \"click the first one\" opens the first result.",
+    "version": "1.8.17",
+    "notes": "NEW: a much smarter ApplyFlow Agent, with every AI you choose. Say it in your own words: it remembers the conversation, picks buttons by number, and can read apps that hide their button names. It checks whether a click worked, tries another way, and never says done when it is not. NVIDIA now starts with a faster model for new users.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-Windows.exe"
   }
 }
