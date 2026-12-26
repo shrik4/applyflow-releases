@@ -1,14 +1,14 @@
 {
   "feedbackUrl": "",
   "android": {
-    "versionCode": 36,
-    "versionName": "1.8.13",
-    "notes": "FIXED: long application forms on company websites, such as Workday, are understood better. FIXED: your LinkedIn address is filled in correctly. FIXED: your saved login for job websites is filled in for you. BETTER: company job lists search by themselves from your resume. BETTER: the same panda, now clear and sharp.",
+    "versionCode": 37,
+    "versionName": "1.8.14",
+    "notes": "NEW: say \"take a photo\" or \"take a selfie\", and the agent opens the camera and presses the button. NEW: ask \"how many fingers am I showing?\" or \"what is in my hand?\" and it looks through the camera. This needs an AI that can see pictures. FIXED: opening apps by name, also with extra words like \"now\" or \"please\". FIXED: \"open WhatsApp and go to Status\" goes to that part of the app. FIXED: \"open ApplyFlow and go to ApplyFlow Agent\" works.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-debug.apk"
   },
   "desktop": {
-    "version": "1.8.13",
-    "notes": "NEW: ask the agent what is on your screen. It works with NVIDIA, other AIs that can see, and local models that can see. NEW: use the models you already have in Ollama or LM Studio. NEW: FreeLLMAPI as an AI choice. FIXED: long application forms on company websites, such as Workday, are understood better. FIXED: your LinkedIn address is filled in correctly. FIXED: your saved login for job websites is filled in for you. BETTER: company job lists search by themselves from your resume. BETTER: the same panda, now clear and sharp. BETTER: a simpler Workspace page.",
+    "version": "1.8.14",
+    "notes": "NEW: say \"take a photo\" or \"take a selfie\", and the agent opens the camera and presses the button. NEW: ask \"how many fingers am I showing?\" or \"what is in my hand?\" and it looks through the camera. This needs an AI that can see pictures. FIXED: opening apps by name, also with extra words like \"now\" or \"please\". FIXED: \"open WhatsApp and go to Status\" goes to that part of the app. FIXED: \"open ApplyFlow and go to ApplyFlow Agent\" works.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-Windows.exe"
   }
 }

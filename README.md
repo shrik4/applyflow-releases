@@ -65,6 +65,7 @@ A helper for your whole PC or phone. Type what you want, or call it by the name 
 - **Opens and controls apps:** open apps and websites, search, type, scroll, play music, change the volume.
 - **Everyday help without any AI key:** weather, news, sums, timers, alarms, reminders, and notes like *"remember that I park on level 3"*.
 - **Sees your screen (Windows):** ask *"what do you see on my screen?"*. It needs an AI that can look at pictures.
+- **Uses the camera when you ask:** *"take a selfie"*, or *"how many fingers am I showing?"* with an AI that can look at pictures.
 - **Follow-ups:** it knows what *"it"*, *"next"* and *"do it again"* mean.
 - **Bigger tasks** with your AI key, or on a strong PC with a free offline model.
 - **Always asks first** before it sends, buys, posts or deletes. You can stop it at any time.
