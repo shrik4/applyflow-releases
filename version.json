@@ -1,14 +1,14 @@
 {
   "feedbackUrl": "",
   "android": {
-    "versionCode": 38,
-    "versionName": "1.8.15",
-    "notes": "FIXED: \"open Calculator\" and then \"type 12 + 10\" presses the keys in the Calculator. FIXED: Groq works again with new models, and OpenAI has its new ones.",
+    "versionCode": 39,
+    "versionName": "1.8.16",
+    "notes": "FIXED: Company job lists find many more jobs. Names like GenAI Engineer or HR Executive, several cities, Work from home and spelling mistakes like Banglore now work, and when nothing is found it says the real reason. FIXED: ask \"what am I watching?\" and it looks at your screen. NEW: \"click the first one\" opens the first result.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-debug.apk"
   },
   "desktop": {
-    "version": "1.8.15",
-    "notes": "FASTER: the panda starts talking while the AI is still answering, and the Windows voice starts sooner. The agent now uses the AI you chose in Settings first, also FreeLLMAPI. FIXED: \"open Calculator\" and then \"type 12 + 10\" goes into the Calculator, not Notepad. When it cannot see where to write, it asks. FIXED: Groq works again with new models. BETTER: one clear start button in Workspace. FreeLLMAPI: Settings now links to the right download page.",
+    "version": "1.8.16",
+    "notes": "FIXED: Company job lists find many more jobs. Names like GenAI Engineer or HR Executive, several cities, Work from home and spelling mistakes like Banglore now work, and when nothing is found it says the real reason. FIXED: ask \"what am I watching?\" and it looks at your screen. NEW: \"click the first one\" opens the first result.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-Windows.exe"
   }
 }
