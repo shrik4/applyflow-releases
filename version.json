@@ -1,14 +1,14 @@
 {
   "feedbackUrl": "",
   "android": {
-    "versionCode": 40,
-    "versionName": "1.8.17",
-    "notes": "NVIDIA now starts with a faster model for new users. The big change in this version is a much smarter ApplyFlow Agent on Windows.",
+    "versionCode": 41,
+    "versionName": "1.8.18",
+    "notes": "Same phone app, kept in step with the Windows version. Nothing looks different, and your settings and history stay.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-debug.apk"
   },
   "desktop": {
-    "version": "1.8.17",
-    "notes": "NEW: a much smarter ApplyFlow Agent, with every AI you choose. Say it in your own words: it remembers the conversation, picks buttons by number, and can read apps that hide their button names. It checks whether a click worked, tries another way, and never says done when it is not. NVIDIA now starts with a faster model for new users.",
+    "version": "1.8.18",
+    "notes": "ApplyFlow Agent can find and open your own files (\"open my resume\", \"find the budget file\"), drag one thing onto another, and scroll just one list. It asks before dragging files or using the bin. Job applying and the agent are now two separate parts inside the app, so an update to one cannot easily disturb the other. Your settings, history and logins stay.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-Windows.exe"
   }
 }
