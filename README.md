@@ -93,7 +93,7 @@ The Android app works on its own, without a PC. It has the same job search, the 
 | **Groq** | Your key from console.groq.com |
 | **OpenAI (ChatGPT)** | Your key from platform.openai.com |
 | **Ollama or LM Studio** (Windows) | The models you already have there. No key |
-| **FreeLLMAPI** (Windows) | The separate FreeLLMAPI app, with your own free keys in it |
+| **FreeLLMAPI** (Windows) | The separate FreeLLMAPI app, [downloaded from its own page](https://github.com/tashfeenahmed/freellmapi/releases/latest), with your own free keys in it |
 
 When one model is busy, ApplyFlow tries the next one.
 

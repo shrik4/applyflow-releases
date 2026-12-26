@@ -1,0 +1,66 @@
+{
+  "cloud": [
+    {
+      "name": "Google Gemini",
+      "models": [
+        "3.5 Flash Lite",
+        "3.5 Flash",
+        "3.8 Flash",
+        "3.1 Flash Lite",
+        "2.5 Flash Lite",
+        "2.5 Pro"
+      ]
+    },
+    {
+      "name": "OpenAI",
+      "models": [
+        "GPT-6 luna",
+        "GPT-6.1 terra"
+      ]
+    },
+    {
+      "name": "Groq",
+      "models": [
+        "GPT-OSS 120B",
+        "GPT-OSS 20B",
+        "Qwen3.8 27B"
+      ]
+    },
+    {
+      "name": "NVIDIA",
+      "models": [
+        "Nemotron 3 Ultra 550B",
+        "Nemotron 3.5 Lightning 30B",
+        "Nemotron 3.5 Super VL 120B",
+        "Qwen4 35B",
+        "GLM 5.3 Flash"
+      ]
+    }
+  ],
+  "offline": [
+    {
+      "name": "Qwen2.5 0.5B",
+      "bytes": 491400032,
+      "phone": true,
+      "tasks": false
+    },
+    {
+      "name": "Llama 3.2 1B",
+      "bytes": 807694464,
+      "phone": true,
+      "tasks": false
+    },
+    {
+      "name": "Qwen3.5 2B",
+      "bytes": 1280835840,
+      "phone": true,
+      "tasks": false
+    },
+    {
+      "name": "Qwen3.5 4B",
+      "bytes": 2740937888,
+      "phone": false,
+      "tasks": true
+    }
+  ]
+}
