@@ -1,14 +1,14 @@
 {
   "feedbackUrl": "",
   "android": {
-    "versionCode": 41,
-    "versionName": "1.8.18",
-    "notes": "Same phone app, kept in step with the Windows version. Nothing looks different, and your settings and history stay.",
+    "versionCode": 42,
+    "versionName": "1.8.19",
+    "notes": "A wrong Google AI key is now named as such, instead of an unclear error. Everything else stays as it was.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-debug.apk"
   },
   "desktop": {
-    "version": "1.8.18",
-    "notes": "ApplyFlow Agent can find and open your own files (\"open my resume\", \"find the budget file\"), drag one thing onto another, and scroll just one list. It asks before dragging files or using the bin. Job applying and the agent are now two separate parts inside the app, so an update to one cannot easily disturb the other. Your settings, history and logins stay.",
+    "version": "1.8.19",
+    "notes": "ApplyFlow Agent has a new page: the panda moves for everything it does, in a ring or big on the whole page, in seven colours. Say its name once and keep talking; your words appear on the screen. Choose private listening on this PC, or instant listening in five languages, with Hindi and Portuguese. Many new voices. Pilot mode, and Vision mode with your camera. Email, calendar, a morning brief, routines, web answers, Telegram, PC care. It can learn your voice, lock itself with a PIN, and answer your phone at home. Everything is behind the Settings and Activity buttons.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-Windows.exe"
   }
 }
