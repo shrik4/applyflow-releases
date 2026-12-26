@@ -1,14 +1,14 @@
 {
   "feedbackUrl": "",
   "android": {
-    "versionCode": 35,
-    "versionName": "1.8.12",
-    "notes": "NEW: company job lists. ApplyFlow asks more than 80 companies directly for open jobs and opens their application form, without LinkedIn. Tick it under Where should I look?. NEW every day: jobs you applied to or skipped are never opened again, and LinkedIn shows the newest jobs first. NEW: see how well each job fits your resume, and skip the ones that do not. NEW: a proof picture of what the website said after sending, in History. Closed jobs are skipped at once.",
+    "versionCode": 36,
+    "versionName": "1.8.13",
+    "notes": "FIXED: long application forms on company websites, such as Workday, are understood better. FIXED: your LinkedIn address is filled in correctly. FIXED: your saved login for job websites is filled in for you. BETTER: company job lists search by themselves from your resume. BETTER: the same panda, now clear and sharp.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-debug.apk"
   },
   "desktop": {
-    "version": "1.8.12",
-    "notes": "NEW: company job lists. ApplyFlow asks more than 80 companies directly for open jobs and opens their application form, without LinkedIn. Tick it under Where to apply. NEW every day: jobs you applied to or skipped are never opened again, and LinkedIn shows the newest jobs first. NEW: see how well each job fits your resume, and skip the ones that do not. NEW: a proof picture of what the website said after sending, in History. Closed jobs are skipped at once. FIXED: on some simple forms, choosing a city could send the application before you checked it.",
+    "version": "1.8.13",
+    "notes": "NEW: ask the agent what is on your screen. It works with NVIDIA, other AIs that can see, and local models that can see. NEW: use the models you already have in Ollama or LM Studio. NEW: FreeLLMAPI as an AI choice. FIXED: long application forms on company websites, such as Workday, are understood better. FIXED: your LinkedIn address is filled in correctly. FIXED: your saved login for job websites is filled in for you. BETTER: company job lists search by themselves from your resume. BETTER: the same panda, now clear and sharp. BETTER: a simpler Workspace page.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-Windows.exe"
   }
 }

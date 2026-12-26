@@ -64,6 +64,7 @@ A helper for your whole PC or phone. Type what you want, or call it by the name 
 
 - **Opens and controls apps:** open apps and websites, search, type, scroll, play music, change the volume.
 - **Everyday help without any AI key:** weather, news, sums, timers, alarms, reminders, and notes like *"remember that I park on level 3"*.
+- **Sees your screen (Windows):** ask *"what do you see on my screen?"*. It needs an AI that can look at pictures.
 - **Follow-ups:** it knows what *"it"*, *"next"* and *"do it again"* mean.
 - **Bigger tasks** with your AI key, or on a strong PC with a free offline model.
 - **Always asks first** before it sends, buys, posts or deletes. You can stop it at any time.
@@ -90,6 +91,8 @@ The Android app works on its own, without a PC. It has the same job search, the 
 | **NVIDIA** | Your free key from build.nvidia.com |
 | **Groq** | Your key from console.groq.com |
 | **OpenAI (ChatGPT)** | Your key from platform.openai.com |
+| **Ollama or LM Studio** (Windows) | The models you already have there. No key |
+| **FreeLLMAPI** (Windows) | The separate FreeLLMAPI app, with your own free keys in it |
 
 When one model is busy, ApplyFlow tries the next one.
 
@@ -101,6 +104,7 @@ When one model is busy, ApplyFlow tries the next one.
 | Company job lists, match score and proof pictures | ✓ | ✓ |
 | Reads your resume, also without AI | ✓ | ✓ |
 | Offline AI | ✓ | ✓ |
+| Asks an AI what is on your screen | ✓ | – |
 | ApplyFlow Agent with a name you choose | ✓ | ✓ |
 | Weather, news, reminders, sums | ✓ | ✓ |
 | Dark theme | – | ✓ |
