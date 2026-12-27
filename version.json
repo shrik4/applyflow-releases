@@ -1,14 +1,14 @@
 {
   "feedbackUrl": "",
   "android": {
-    "versionCode": 44,
-    "versionName": "1.8.21",
-    "notes": "Nothing new on the phone. Everything stays as it was.",
+    "versionCode": 45,
+    "versionName": "1.8.22",
+    "notes": "The same version number as the Windows app. Nothing changed on the phone.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-debug.apk"
   },
   "desktop": {
-    "version": "1.8.21",
-    "notes": "My phone: a button to install Tailscale, for using this PC from anywhere. It opens the official page in your own browser. The Messages and System boxes on the agent page can be minimized. After you call it once it keeps answering, and says why when it does not. Instant listening no longer shows an Edge window. Big panda is really big now. Better Hindi with a natural Hindi voice. The AI you choose, such as FreeLLMAPI, answers first, and the System box shows who gave the last answer. Vision mode answers reliably and says what is wrong when it cannot. Pilot listens for its name too.",
+    "version": "1.8.22",
+    "notes": "A new panda in 3D with real fur: small, big, in the corner of the screen, and as a large hologram behind the boxes. Friendly, and dangerous only while Full control is on. Full control (Settings): opens Terminal and PowerShell and asks nothing first. Remembers what you talked about, with a Clear all button. The colour changes only the black fur, also on the panda in the corner; new: orange and yellow. Click the panda in the corner and talk, without Hands-free. The unlock box is in front and readable. \"Answer only my voice\" repaired. The agent uses the whole window, pages fit without scrolling, new switches and buttons.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-Windows.exe"
   }
 }
