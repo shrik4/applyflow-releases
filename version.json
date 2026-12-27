@@ -1,14 +1,14 @@
 {
   "feedbackUrl": "",
   "android": {
-    "versionCode": 42,
-    "versionName": "1.8.19",
-    "notes": "A wrong Google AI key is now named as such, instead of an unclear error. Everything else stays as it was.",
+    "versionCode": 43,
+    "versionName": "1.8.20",
+    "notes": "The panda is much clearer. Ask the agent who created it, and it says so.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-debug.apk"
   },
   "desktop": {
-    "version": "1.8.19",
-    "notes": "ApplyFlow Agent has a new page: the panda moves for everything it does, in a ring or big on the whole page, in seven colours. Say its name once and keep talking; your words appear on the screen. Choose private listening on this PC, or instant listening in five languages, with Hindi and Portuguese. Many new voices. Pilot mode, and Vision mode with your camera. Email, calendar, a morning brief, routines, web answers, Telegram, PC care. It can learn your voice, lock itself with a PIN, and answer your phone at home. Everything is behind the Settings and Activity buttons.",
+    "version": "1.8.20",
+    "notes": "The panda is much clearer, changes its whole colour, and can be a hologram. The agent page is new: messages on the left, the panda in the middle with your words under it, System on the right. Type / in the message box for all connections and 64 commands. Use your laptop from anywhere: write to your own Telegram bot, or scan a code and use a page on your phone, at home or through Tailscale. New too: a safety check for your own website, and websites open in your own browser. Ask who created it, and it says so.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-Windows.exe"
   }
 }
