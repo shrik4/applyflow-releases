@@ -1,14 +1,14 @@
 {
   "feedbackUrl": "",
   "android": {
-    "versionCode": 43,
-    "versionName": "1.8.20",
-    "notes": "The panda is much clearer. Ask the agent who created it, and it says so.",
+    "versionCode": 44,
+    "versionName": "1.8.21",
+    "notes": "Nothing new on the phone. Everything stays as it was.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-debug.apk"
   },
   "desktop": {
-    "version": "1.8.20",
-    "notes": "The panda is much clearer, changes its whole colour, and can be a hologram. The agent page is new: messages on the left, the panda in the middle with your words under it, System on the right. Type / in the message box for all connections and 64 commands. Use your laptop from anywhere: write to your own Telegram bot, or scan a code and use a page on your phone, at home or through Tailscale. New too: a safety check for your own website, and websites open in your own browser. Ask who created it, and it says so.",
+    "version": "1.8.21",
+    "notes": "My phone: a button to install Tailscale, for using this PC from anywhere. It opens the official page in your own browser. The Messages and System boxes on the agent page can be minimized. After you call it once it keeps answering, and says why when it does not. Instant listening no longer shows an Edge window. Big panda is really big now. Better Hindi with a natural Hindi voice. The AI you choose, such as FreeLLMAPI, answers first, and the System box shows who gave the last answer. Vision mode answers reliably and says what is wrong when it cannot. Pilot listens for its name too.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-Windows.exe"
   }
 }
