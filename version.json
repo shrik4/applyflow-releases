@@ -1,14 +1,14 @@
 {
   "feedbackUrl": "",
   "android": {
-    "versionCode": 46,
-    "versionName": "1.8.23",
+    "versionCode": 47,
+    "versionName": "1.8.24",
     "notes": "The same version number as the Windows app. Nothing changed on the phone.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-debug.apk"
   },
   "desktop": {
-    "version": "1.8.23",
-    "notes": "New: AI Resume Tailor (page Resume). It makes a fitting resume for each job in your own design: same fonts, colours and columns, only the words change. It shows the keywords of the job, what you have, what is missing, and every change. It never adds skills or numbers that are not in your resume. You approve each resume before it is uploaded, and it checks that the website really has the file. PDF and Word, with a history of all versions. Switch it on under Workspace: Make a fitting resume for each job.",
+    "version": "1.8.24",
+    "notes": "Repaired: the whole job description is read now, also on LinkedIn, so a resume can be made for each job, and How well a job fits works there too. New since 1.8.23: AI Resume Tailor (page Resume). It makes a fitting resume for each job in your own design: same fonts, colours and columns, only the words change. It shows the keywords of the job, what you have, what is missing, and every change. It never adds skills or numbers that are not in your resume. You approve each resume before it is uploaded, and it checks that the website really has the file. PDF and Word, with a history of all versions. Switch it on under Workspace: Make a fitting resume for each job.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-Windows.exe"
   }
 }
