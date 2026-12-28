@@ -1,14 +1,14 @@
 {
   "feedbackUrl": "",
   "android": {
-    "versionCode": 45,
-    "versionName": "1.8.22",
+    "versionCode": 46,
+    "versionName": "1.8.23",
     "notes": "The same version number as the Windows app. Nothing changed on the phone.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-debug.apk"
   },
   "desktop": {
-    "version": "1.8.22",
-    "notes": "A new panda in 3D with real fur: small, big, in the corner of the screen, and as a large hologram behind the boxes. Friendly, and dangerous only while Full control is on. Full control (Settings): opens Terminal and PowerShell and asks nothing first. Remembers what you talked about, with a Clear all button. The colour changes only the black fur, also on the panda in the corner; new: orange and yellow. Click the panda in the corner and talk, without Hands-free. The unlock box is in front and readable. \"Answer only my voice\" repaired. The agent uses the whole window, pages fit without scrolling, new switches and buttons.",
+    "version": "1.8.23",
+    "notes": "New: AI Resume Tailor (page Resume). It makes a fitting resume for each job in your own design: same fonts, colours and columns, only the words change. It shows the keywords of the job, what you have, what is missing, and every change. It never adds skills or numbers that are not in your resume. You approve each resume before it is uploaded, and it checks that the website really has the file. PDF and Word, with a history of all versions. Switch it on under Workspace: Make a fitting resume for each job.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-Windows.exe"
   }
 }

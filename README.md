@@ -40,7 +40,7 @@
 
 1. **Add your resume** (PDF, DOCX or TXT). ApplyFlow reads your name, skills, experience and job titles from it.
 2. **Say which job you want** and where to look.
-3. **Press Start.** It opens each job, fills in the form and attaches your resume.
+3. **Press Start.** It opens each job, fills in the form and attaches your resume, or one made for that job.
 4. **You check it, then it is sent.** You can also let it send by itself.
 
 ## Applying for jobs
@@ -50,6 +50,7 @@
 - **New jobs every day:** a job you applied to or skipped is not opened again, and the newest LinkedIn jobs come first.
 - **Shows how well a job fits:** it compares the skills in the job with your resume, and can skip the ones that do not fit. This works without any AI.
 - **Company websites too:** not only Easy Apply. It goes through forms with several steps, on the company's own page.
+- **A resume for each job (Windows):** the Resume page puts what matters for a job first and rewords your lines, in your own design. It shows the job's keywords, what is missing and every change. It adds nothing that your resume does not say, and you approve each one before it is uploaded. PDF and Word (DOCX).
 - **Honest answers:** when your resume does not say it, ApplyFlow asks you once and remembers your answer. It does not make things up.
 - **One login for job websites:** it can sign in or make the account for you. When a website needs you, for a security check or an Apple, Google or Microsoft account, it waits.
 - **You see where it is filling:** an arrow and a box stay on the field it is working on.
@@ -181,6 +182,7 @@ Please write them **only in [GitHub Issues](https://github.com/shrik4/applyflow-
 ## Your data
 
 - Your resume, answers, history, logins and AI keys stay on your device. Saved passwords are locked by Windows or Android and are never sent to an AI.
+- Resumes made for jobs stay on your PC too. Your original file is never changed.
 - With an online AI, your resume and the questions of the form go to the AI company you chose. With the offline AI they stay on your device.
 - An ApplyFlow account is optional unless the app asks for one. It keeps your email, the days you used the app, Windows or Android, and the version. You can delete it in the app.
 - Job websites have their own rules about automatic applications. Keep *"Let me check before it is sent"* on, and do not send too many at once.
