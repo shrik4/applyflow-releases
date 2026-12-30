@@ -1,14 +1,14 @@
 {
   "feedbackUrl": "",
   "android": {
-    "versionCode": 50,
-    "versionName": "1.8.27",
-    "notes": "New: a one-minute tour shows what ApplyFlow needs from you and where everything is. See it again in About with \"Show me how\".",
+    "versionCode": 51,
+    "versionName": "1.8.28",
+    "notes": "Repaired: the app could close by itself after \"Start applying\". A website that is too heavy for your phone no longer closes ApplyFlow, and if it ever closes again, the next start tells you why.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-debug.apk"
   },
   "desktop": {
-    "version": "1.8.27",
-    "notes": "New: a one-minute tour shows what ApplyFlow needs from you and where everything is; see it again in About. A tidier window: the Start bar stays at the bottom, nothing is cut off, and the settings use plain words. Faster on PCs without a graphics card.",
+    "version": "1.8.28",
+    "notes": "The same version number as the phone app. This update repairs the phone app; nothing changed on the PC.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-Windows.exe"
   }
 }
