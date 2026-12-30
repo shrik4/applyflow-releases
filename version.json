@@ -1,14 +1,14 @@
 {
   "feedbackUrl": "",
   "android": {
-    "versionCode": 48,
-    "versionName": "1.8.25",
-    "notes": "A new, calmer look on every page, light and dark. New: a fitting resume for each job, in your own design, from Word or PDF. It shows what the job wants, what is missing and every change, adds nothing that your resume does not say, and you approve it before it is uploaded. The whole job description is read now. Switch it on under Home: Make a fitting resume for each job. The app is larger than before.",
+    "versionCode": 49,
+    "versionName": "1.8.26",
+    "notes": "Naukri, Foundit, Internshala and Shine: ApplyFlow signs in before it searches, because these websites show their Apply button only after that. Jobs on Foundit are found again. Save your login once (Login for job websites). New since 1.8.25: a calmer look and a fitting resume for each job.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-debug.apk"
   },
   "desktop": {
-    "version": "1.8.25",
-    "notes": "The same version number as the phone app. Nothing changed on the PC since 1.8.24, which reads the whole job description, also on LinkedIn, and makes a fitting resume for each job (page Resume).",
+    "version": "1.8.26",
+    "notes": "Naukri, Foundit, Internshala and Shine: ApplyFlow signs in before it searches, because these websites show their Apply button only after that. Jobs on Foundit are found again. Save your login once (Login for job websites).",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-Windows.exe"
   }
 }
