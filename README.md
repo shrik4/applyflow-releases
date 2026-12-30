@@ -50,7 +50,7 @@
 - **New jobs every day:** a job you applied to or skipped is not opened again, and the newest LinkedIn jobs come first.
 - **Shows how well a job fits:** it compares the skills in the job with your resume, and can skip the ones that do not fit. This works without any AI.
 - **Company websites too:** not only Easy Apply. It goes through forms with several steps, on the company's own page.
-- **A resume for each job (Windows):** the Resume page puts what matters for a job first and rewords your lines, in your own design. It shows the job's keywords, what is missing and every change. It adds nothing that your resume does not say, and you approve each one before it is uploaded. PDF and Word (DOCX).
+- **A resume for each job (Windows and Android):** it puts what matters for a job first and rewords your lines, in your own design. It shows the job's keywords, what is missing and every change. It adds nothing that your resume does not say, and you approve each one before it is uploaded. PDF and Word (DOCX).
 - **Honest answers:** when your resume does not say it, ApplyFlow asks you once and remembers your answer. It does not make things up.
 - **One login for job websites:** it can sign in or make the account for you. When a website needs you, for a security check or an Apple, Google or Microsoft account, it waits.
 - **You see where it is filling:** an arrow and a box stay on the field it is working on.
