@@ -45,6 +45,7 @@
 
 ## Applying for jobs
 
+- **A short tour at the first start:** it shows what is needed, what is your choice, and where everything is. "Show me how" in About shows it again.
 - **Many job websites:** LinkedIn, Naukri, Indeed, Foundit, Internshala, Shine, and any careers page you add.
 - **Asks companies directly:** more than 80 companies, such as Okta, Stripe, Razorpay and InMobi, publish their open jobs. ApplyFlow reads those lists and opens the form itself. No login needed.
 - **New jobs every day:** a job you applied to or skipped is not opened again, and the newest LinkedIn jobs come first.

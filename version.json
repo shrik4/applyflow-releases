@@ -1,14 +1,14 @@
 {
   "feedbackUrl": "",
   "android": {
-    "versionCode": 49,
-    "versionName": "1.8.26",
-    "notes": "Naukri, Foundit, Internshala and Shine: ApplyFlow signs in before it searches, because these websites show their Apply button only after that. Jobs on Foundit are found again. Save your login once (Login for job websites). New since 1.8.25: a calmer look and a fitting resume for each job.",
+    "versionCode": 50,
+    "versionName": "1.8.27",
+    "notes": "New: a one-minute tour shows what ApplyFlow needs from you and where everything is. See it again in About with \"Show me how\".",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-debug.apk"
   },
   "desktop": {
-    "version": "1.8.26",
-    "notes": "Naukri, Foundit, Internshala and Shine: ApplyFlow signs in before it searches, because these websites show their Apply button only after that. Jobs on Foundit are found again. Save your login once (Login for job websites).",
+    "version": "1.8.27",
+    "notes": "New: a one-minute tour shows what ApplyFlow needs from you and where everything is; see it again in About. A tidier window: the Start bar stays at the bottom, nothing is cut off, and the settings use plain words. Faster on PCs without a graphics card.",
     "downloadUrl": "https://github.com/shrik4/applyflow-releases/releases/latest/download/ApplyFlow-Windows.exe"
   }
 }
